@@ -1,0 +1,5 @@
+name: "code-understanding-notes"
+title: "コード理解ノート"
+description: "AIに書かせたコードを自分の言葉で説明できるようにする。参照場所と「確かめる問い」だけのノートを毎日1枚書き、実コードとの答え合わせで理解を確かめる方法。"
+category: "Work and knowledge"
+include_in_prompt: false
